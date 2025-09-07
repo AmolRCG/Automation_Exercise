@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AutomationExerciseTestSuite">
+    <listeners>
+        <listener class-name="automationexercise.listeners.ExtentTestListener"/>
+    </listeners>
+    <test name="AutomationExerciseTests">
+        <classes>
+            <class name="automationexercise.PlaywrightTests"/>
+        </classes>
+    </test>
+</suite>
